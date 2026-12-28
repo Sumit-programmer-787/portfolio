@@ -2,7 +2,7 @@
 
 My personal portfolio website, showing my projects, experience and skills.
 
-**Live site:** []
+**Live site:** [https://sumit-kumar-portfolio-omega.vercel.app/]
 
 ## Features
 
