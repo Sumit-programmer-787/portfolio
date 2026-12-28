@@ -1,30 +1,47 @@
-# Professional portfolio website
+# Sumit Kumar | Portfolio
 
-*Automatically synced with your [v0.dev](https://v0.dev) deployments*
+My personal portfolio website, showing my projects, experience and skills.
 
-[![Deployed on Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black?style=for-the-badge&logo=vercel)](https://vercel.com/k213064-nuedupks-projects/v0-professional-portfolio-website)
-[![Built with v0](https://img.shields.io/badge/Built%20with-v0.dev-black?style=for-the-badge)](https://v0.dev/chat/projects/sw4x0VzL0Sm)
+**Live site:** []
 
-## Overview
+## Features
 
-This repository will stay in sync with your deployed chats on [v0.dev](https://v0.dev).
-Any changes you make to your deployed app will be automatically pushed to this repository from [v0.dev](https://v0.dev).
+- Dark and light mode
+- Animations built with Framer Motion
+- Animated project cards with live demo and GitHub links
+- Resume download
+- Email contact options
+- Works on mobile and desktop
 
-## Deployment
+## Tech Stack
 
-Your project is live at:
+Next.js, React, TypeScript, Tailwind CSS, Framer Motion
 
-**[https://vercel.com/k213064-nuedupks-projects/v0-professional-portfolio-website](https://vercel.com/k213064-nuedupks-projects/v0-professional-portfolio-website)**
+## Projects Shown
 
-## Build your app
+- QuizSprint
+- Wanderlust
+- Deep Packet Inspection Tool
+- College Platform
+- ChaiBoard
 
-Continue building your app on:
+## Run Locally
 
-**[https://v0.dev/chat/projects/sw4x0VzL0Sm](https://v0.dev/chat/projects/sw4x0VzL0Sm)**
+```bash
+git clone https://github.com/Sumit-programmer-787/portfolio.git
+cd portfolio
+npx pnpm install
+npx pnpm dev
+```
 
-## How It Works
+Open http://localhost:3000
 
-1. Create and modify your project using [v0.dev](https://v0.dev)
-2. Deploy your chats from the v0 interface
-3. Changes are automatically pushed to this repository
-4. Vercel deploys the latest version from this repository
+## Credits
+
+Started from a v0 template and customised with my own content.
+
+## Contact
+
+- Email: sumitkumar787se@gmail.com
+- LinkedIn: https://www.linkedin.com/in/sumit-kumar-42391b353k
+- GitHub: https://github.com/Sumit-programmer-787
